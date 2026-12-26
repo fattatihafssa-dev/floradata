@@ -1,0 +1,57 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../dockker/01_create_database.sql"
+		}
+	],
+	"settings": {
+		"sqltools.connections": [
+			{
+				"mysqlOptions": {
+					"authProtocol": "default",
+					"enableSsl": "Disabled"
+				},
+				"ssh": "Disabled",
+				"previewLimit": 50,
+				"server": "\tlocalhost",
+				"port": 3306,
+				"driver": "MySQL",
+				"name": "\tFloraDesk",
+				"database": "\tfloradesk_db",
+				"username": "\troot"
+			},
+			{
+				"mysqlOptions": {
+					"authProtocol": "default",
+					"enableSsl": "Disabled"
+				},
+				"ssh": "Disabled",
+				"previewLimit": 50,
+				"server": "localhost",
+				"port": 3306,
+				"driver": "MySQL",
+				"name": "FloraDesk",
+				"database": "\tfloradesk_db",
+				"username": "root"
+			},
+			{
+				"mysqlOptions": {
+					"authProtocol": "default",
+					"enableSsl": "Disabled"
+				},
+				"ssh": "Disabled",
+				"previewLimit": 50,
+				"server": "127.0.0.1",
+				"port": 3307,
+				"driver": "MySQL",
+				"database": "floradesk",
+				"name": "FloraDesk Docker",
+				"username": "root",
+				"askForPassword": true
+			}
+		]
+	}
+}
